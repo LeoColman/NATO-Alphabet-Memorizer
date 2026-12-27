@@ -4,7 +4,7 @@ import java.util.Properties
 plugins {
   id("com.android.application")
   kotlin("android")
-  id("io.gitlab.arturbosch.detekt").version("1.22.0")
+  id("io.gitlab.arturbosch.detekt").version("1.23.8")
 }
 
 android {
